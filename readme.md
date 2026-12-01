@@ -13,7 +13,7 @@ The exam will cover material from the six homework assignments/weeks we have dis
   4. Downsampling and Upsampling
   5. Filter Banks
   6. Wavelets
-  7. 
+
 The exam is being designed so that each question roughly covers one homework assignment / week, with filter banks and wavelets combined into the question (like most of the old exams on Canvas). 
 
 ## The Ground Rules for the Exam
