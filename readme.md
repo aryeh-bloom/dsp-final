@@ -1,9 +1,9 @@
-###Exam #2 on Wednesday (Dec. 2nd): Guidelines and Expectations
+# Exam #2 on Wednesday (Dec. 2nd): Guidelines and Expectations
 Hello everyone!
 
 As a reminder, Exam #2 is this upcoming Wednesday, December 2nd. It's at the same time and place as our typical class. The exam is designed to take about 50 minutes (about 10 minutes per question). 
 
-##Material Coverage
+## Material Coverage
 
 The exam will cover material from the six homework assignments/weeks we have discussed since Exam #1.  So, specifically, the topics include: 
 
@@ -16,7 +16,7 @@ The exam will cover material from the six homework assignments/weeks we have dis
   7. 
 The exam is being designed so that each question roughly covers one homework assignment / week, with filter banks and wavelets combined into the question (like most of the old exams on Canvas). 
 
-##The Ground Rules for the Exam
+## The Ground Rules for the Exam
 
 • One 8.5 by 11-inch cheat sheet (double-sided) may be used [note that you may not bring any assistive device -- like a magnifying glass -- to read your notes]
 • No calculators or computers may be used
